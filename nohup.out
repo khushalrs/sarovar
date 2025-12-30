@@ -1,0 +1,23 @@
+2025-11-30 17:52:18,275 - INFO - Starting Stay Vista extraction...
+2025-11-30 17:52:18,275 - INFO - Extracting listing URLs from sitemap...
+2025-11-30 17:52:19,341 - INFO - Loaded robots.txt from https://www.stayvista.com/robots.txt
+2025-11-30 17:52:21,208 - INFO - Found 1778 villa URLs
+2025-11-30 17:52:21,209 - INFO - [1/1778] Extracting: https://www.stayvista.com/villa/la-palm-8-bhk-villa-with-private-pool
+2025-11-30 17:52:22,727 - INFO - [2/1778] Extracting: https://www.stayvista.com/villa/aqua-and-sage-4-bhk-villa-in-karjat-with-private-pool-and-spacious-rooms
+2025-11-30 17:52:24,357 - INFO - [3/1778] Extracting: https://www.stayvista.com/villa/sage-at-bask-in-the-greens-2-bhk-villa-in-coorg-with-spacious-rooms
+2025-11-30 17:52:25,820 - INFO - [4/1778] Extracting: https://www.stayvista.com/villa/crystal-drizzle-at-raindrops
+2025-11-30 17:52:27,316 - INFO - [5/1778] Extracting: https://www.stayvista.com/villa/joie-de-vivre-at-normandy-house
+2025-11-30 17:52:28,761 - INFO - [6/1778] Extracting: https://www.stayvista.com/villa/villa-aruvi
+2025-11-30 17:52:30,234 - INFO - [7/1778] Extracting: https://www.stayvista.com/villa/the-river-villa
+Traceback (most recent call last):
+  File "/Users/mainaksaha/Desktop/MASTERS/Project/sarovar/scrape_stayvista.py", line 71, in <module>
+    main()
+    ~~~~^^
+  File "/Users/mainaksaha/Desktop/MASTERS/Project/sarovar/scrape_stayvista.py", line 35, in main
+    property_data = extractor.extract_property_data(listing_url)
+  File "/Users/mainaksaha/Desktop/MASTERS/Project/sarovar/extractors.py", line 404, in extract_property_data
+    soup = self.scraper.fetch_page(listing_url)
+  File "/Users/mainaksaha/Desktop/MASTERS/Project/sarovar/scraper.py", line 89, in fetch_page
+    time.sleep(self.delay)  # Be respectful with rate limiting
+    ~~~~~~~~~~^^^^^^^^^^^^
+KeyboardInterrupt
