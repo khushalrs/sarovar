@@ -36,6 +36,7 @@ scraper.log
 *~
 
 # OS
+.env
 .DS_Store
 Thumbs.db
 
